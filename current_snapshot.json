@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "timestamp": "2026-05-03T10:33:50.914892",
+    "directory": "/tmp/integrity_test"
+  },
+  "files": {
+    "/tmp/integrity_test/another_file.txt": {
+      "path": "/tmp/integrity_test/another_file.txt",
+      "owner": "ubuntu",
+      "permissions": "-rw-rw-r--",
+      "sha256": "2f35e5ed0b37d7cd0bf12cf07118665ccf1bc09ee54a55efb1e733c8e0181011",
+      "mtime": 1777775628.0758092
+    },
+    "/tmp/integrity_test/third_file.txt": {
+      "path": "/tmp/integrity_test/third_file.txt",
+      "owner": "ubuntu",
+      "permissions": "-rw-rw-r--",
+      "sha256": "ee0fe8004877421e0cdd468cacd4f5829b5a4fc62793f29f9b7bd650a362373a",
+      "mtime": 1777775628.4158087
+    },
+    "/tmp/integrity_test/test_file.txt": {
+      "path": "/tmp/integrity_test/test_file.txt",
+      "owner": "ubuntu",
+      "permissions": "-rw-r--r--",
+      "sha256": "9a5bf0a18062f909dffddf274c76f5193e8f03ffee4970ad521e49545b2fb339",
+      "mtime": 1777775630.3118062
+    }
+  }
+}
